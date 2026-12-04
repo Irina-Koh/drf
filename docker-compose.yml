@@ -7,8 +7,8 @@ services:
     env_file:
       - .env
     volumes:
-      - .:/code
-      - static_volume:/code/static
+      - .:/app
+      - static_volume:/app/static
     ports:
       - "8000:8000"
     depends_on:
