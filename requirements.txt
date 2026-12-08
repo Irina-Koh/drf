@@ -11,6 +11,4 @@ django-celery-beat==2.9.0
 django-filter==25.1
 drf-yasg==1.21.7
 stripe==17.1.0
-
-
-
+flake8==7.5.0
