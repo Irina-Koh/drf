@@ -5,12 +5,15 @@ __pycache__
 *.pyo
 *.pyd
 .env
+.env.*
+!.env.template
 .venv
 venv
 media
-static
+staticfiles
 .pytest_cache
 .mypy_cache
 .coverage
 htmlcov
 *.sqlite3
+*.log
