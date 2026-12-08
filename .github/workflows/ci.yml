@@ -146,6 +146,7 @@ jobs:
           script: |
             set -e
             cd /var/www/drf
+            git pull --ff-only origin $(git rev-parse --abbrev-ref HEAD)
             echo "${{ secrets.DOCKER_HUB_ACCESS_TOKEN }}" | sudo docker login -u "${{ secrets.DOCKER_HUB_USERNAME }}" --password-stdin
             sudo env DOCKER_IMAGE="${{ secrets.DOCKER_HUB_USERNAME }}/drf:latest" docker compose pull web
             sudo env DOCKER_IMAGE="${{ secrets.DOCKER_HUB_USERNAME }}/drf:latest" docker compose up -d --remove-orphans
