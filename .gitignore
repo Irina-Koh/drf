@@ -215,3 +215,11 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 .idea
+
+# Local/deploy artifacts
+.env.*
+!.env.template
+*.pyc
+.venv/
+staticfiles/
+media/

@@ -1,5 +1,4 @@
 from django.shortcuts import get_object_or_404
-from django.urls import reverse
 from rest_framework.generics import (CreateAPIView, DestroyAPIView,
                                      ListAPIView, RetrieveAPIView,
                                      UpdateAPIView)
@@ -8,8 +7,6 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 from rest_framework.viewsets import ModelViewSet
 
-import course
-import users
 from course.models import Course, Lesson, PaymentCourse
 from course.serializers import (CourseDetailSerializer, CourseSerializer,
                                 LessonSerializer, PaymentCourseSerializer)

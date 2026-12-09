@@ -61,6 +61,7 @@ class CourseTestCase(APITestCase):
                     "name": self.course.name,
                     "description": self.course.description,
                     "preview": None,
+                    "is_updated": False,
                     "owner": self.user.pk,
                 }
             ],
